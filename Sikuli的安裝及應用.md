@@ -5,3 +5,8 @@ https://www.modb.pro/db/379867
 
 
 1. Real Screen needed
+
+
+* 論壇 
+
+https://launchpad.net/sikuli

@@ -2,6 +2,8 @@
 
 http://sikulix.com/quickstart/
 
+https://raiman.github.io/SikuliX1/downloads.html
+
 
 
 1. Real Screen needed

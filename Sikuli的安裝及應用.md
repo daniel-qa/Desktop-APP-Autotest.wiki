@@ -10,6 +10,7 @@ https://raiman.github.io/SikuliX1/downloads.html
 To start the SikuliX IDE, you have the following options:
 
 **double click sikulix.jar** (on Linux you might need to switch on the executable bit)
+
 use **java -jar path-to-sikulix.jar** optionally with parameters on a comman
 
 

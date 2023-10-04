@@ -1,0 +1,1 @@
+![](http://doc.sikuli.org/_images/SystemDesign.png)

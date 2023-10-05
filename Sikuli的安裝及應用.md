@@ -14,7 +14,12 @@ To start the SikuliX IDE, you have the following options:
 use **java -jar path-to-sikulix.jar** optionally with parameters on a comman
 
 
+* call_sikulix.bat
 
+```
+rem java -versions
+java -jar D:\\Software\\Sikulix\\sikulixide-2.0.5-win.jar
+```
 
 1. Real Screen needed
 

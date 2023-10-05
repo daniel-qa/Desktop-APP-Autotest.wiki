@@ -12,3 +12,5 @@ https://www.tpisoftware.com/tpu/articleDetails/876
 ### [Sikuli的安裝及應用](https://github.com/daniel-qa/Desktop-APP-Autotest/wiki/Sikuli%E7%9A%84%E5%AE%89%E8%A3%9D%E5%8F%8A%E6%87%89%E7%94%A8)
 
 * [Sikuli Hello World](https://github.com/daniel-qa/Desktop-APP-Autotest/wiki/Sikuli-Hello-World)
+
+### [常用函式]()

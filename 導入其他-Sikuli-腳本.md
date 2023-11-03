@@ -1,11 +1,10 @@
-### Import Selenium py 程式，進行網頁測試
+### 執行外部 python 程式
 
 ```
 import subprocess
 
 # 调用 script2.py
 subprocess.call(["python", "script2.py"])
-
 ```
 
 http://doc.sikuli.org/globals.html#importing-other-sikuli-scripts-reuse-code-and-images

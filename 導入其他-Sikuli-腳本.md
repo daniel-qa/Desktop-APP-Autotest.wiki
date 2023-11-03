@@ -1,5 +1,4 @@
 ### 執行外部 python 程式
-
 ```
 import subprocess
 
@@ -10,6 +9,8 @@ selenium_script_path = "/path/to/your/selenium/script.py"
 # 使用subprocess来运行Selenium脚本
 subprocess.call(["python", selenium_script_path])
 ```
+
+P.S sikilux 中，直接使用 selenium 會出錯，要用外部呼叫的方式執行selenium程式
 
 http://doc.sikuli.org/globals.html#importing-other-sikuli-scripts-reuse-code-and-images
 

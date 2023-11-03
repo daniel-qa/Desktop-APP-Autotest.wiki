@@ -7,7 +7,7 @@
 
 ### [滑鼠操作](https://github.com/daniel-qa/Desktop-APP-Autotest/wiki/%E6%BB%91%E9%BC%A0%E6%93%8D%E4%BD%9C)
 
-### [導入其他 Sikuli 腳本]()
+### [導入其他 Sikuli 腳本](https://github.com/daniel-qa/Desktop-APP-Autotest/wiki/%E5%B0%8E%E5%85%A5%E5%85%B6%E4%BB%96-Sikuli-%E8%85%B3%E6%9C%AC)
 
 
 

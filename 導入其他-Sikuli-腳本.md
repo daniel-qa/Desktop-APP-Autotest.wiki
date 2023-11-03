@@ -5,6 +5,7 @@ import subprocess
 
 # 指定Selenium脚本的路径
 selenium_script_path = "/path/to/your/selenium/script.py"
+#selenium_script_path = r"\path\to\your\selenium\script.py"  # windows
 
 # 使用subprocess来运行Selenium脚本
 subprocess.call(["python", selenium_script_path])

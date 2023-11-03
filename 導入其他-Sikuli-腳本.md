@@ -1,5 +1,10 @@
 ### Import Selenium py 程式，進行網頁測試
+
 ```
+import subprocess
+
+# 调用 script2.py
+subprocess.call(["python", "script2.py"])
 
 ```
 

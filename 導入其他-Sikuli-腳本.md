@@ -30,7 +30,9 @@ myScriptPath = "/someDirectory/myLibrary"
 
 # all systems
 if not myScriptPath in sys.path: sys.path.append(myScriptPath)
-
+```
+在同一層目錄，不用 append 目錄至 sys.path
+```
 # supposing there is a myLib.sikuli
 import myLib
 

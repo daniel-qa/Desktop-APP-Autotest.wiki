@@ -1,5 +1,8 @@
 http://doc.sikuli.org/globals.html#importing-other-sikuli-scripts-reuse-code-and-images
 
+* Import Selenium py 程式，進行網頁測試
+
+
 * 先決條件：
 
 包含要匯入的 .sikuli 的目錄/資料夾必須位於sys.path中（請參閱下文：用法）

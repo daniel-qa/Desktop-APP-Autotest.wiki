@@ -17,18 +17,18 @@ http://doc.sikuli.org/globals.html#importing-other-sikuli-scripts-reuse-code-and
 此範例包含避免重複輸入的建議：
 
 ```
-# 範例 - 選擇您自己的命名
-# 在 Windows 上
-myScriptPath  =  "c: \\ someDirectory \\ myLibrary" 
-# 在 Mac/Linux 上
-myScriptPath  =  "/someDirectory/myLibrary"
+# an example - choose your own naming
+# on Windows
+myScriptPath = "c:\\someDirectory\\myLibrary"
+# on Mac/Linux
+myScriptPath = "/someDirectory/myLibrary"
 
-# 所有系統
-（如果 不是 sys中的myScriptPath） 。路徑：系統. 路徑。附加（myScriptPath ）  
+# all systems
+if not myScriptPath in sys.path: sys.path.append(myScriptPath)
 
-# 假設有一個 myLib.sikuli 
-import  myLib
+# supposing there is a myLib.sikuli
+import myLib
 
-# 假設 myLib.sikuli 包含一個函數 "def myFunction():" 
-myLib 。myFunction ()  # 進行調用
+# supposing myLib.sikuli contains a function "def myFunction():"
+myLib.myFunction() # makes the call
 ```

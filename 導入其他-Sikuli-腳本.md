@@ -3,8 +3,12 @@
 ```
 import subprocess
 
-# 调用 script2.py
-subprocess.call(["python", "script2.py"])
+# 指定Selenium脚本的路径
+selenium_script_path = "/path/to/your/selenium/script.py"
+
+# 使用subprocess来运行Selenium脚本
+subprocess.call(["python", selenium_script_path])
+
 ```
 
 http://doc.sikuli.org/globals.html#importing-other-sikuli-scripts-reuse-code-and-images

@@ -9,7 +9,9 @@
 
 ### [導入其他 Sikuli 腳本](https://github.com/daniel-qa/Desktop-APP-Autotest/wiki/%E5%B0%8E%E5%85%A5%E5%85%B6%E4%BB%96-Sikuli-%E8%85%B3%E6%9C%AC)
 
-
-
+### 等待元件
+```
+  wait("1698911937281.png",30)
+```
 
 ### [常用函式](https://github.com/daniel-qa/Desktop-APP-Autotest/wiki/%E5%B8%B8%E7%94%A8%E5%87%BD%E5%BC%8F)

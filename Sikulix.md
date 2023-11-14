@@ -19,7 +19,7 @@
 
 ### 前置作業
 
-* 加大JVM
+* **加大JVM**
 ```
 java -Xms1g -Xmx4g -jar sikulix.jar
 ```

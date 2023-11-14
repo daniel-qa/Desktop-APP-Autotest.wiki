@@ -21,6 +21,6 @@
 
 * **加大JVM**
 ```
-java -Xms1g -Xmx4g -jar sikulixide-2.0.5-win.jar
+java -Xms1g -Xmx2g -jar sikulixide-2.0.5-win.jar
 ```
 這個指令會讓 SikuliX 在啟動時分配 1GB 的初始記憶體，並且最大可使用 2GB 的記憶體。

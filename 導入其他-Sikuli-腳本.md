@@ -1,5 +1,6 @@
 ```
-SikuliX 使用 Python，但內部使用的解釋器是 Jython（在語言等級 2.5 上功能相容）。Jython 是基於 Java，無法匯入基於 C 的 Python 內容，例如 win32api。
+SikuliX 使用 Python，但內部使用的解釋器是 Jython（在語言等級 2.5 上功能相容）。
+Jython 是基於 Java，無法匯入基於 C 的 Python 內容，例如 win32api。
 ```
 
 ### 執行外部 python 程式

@@ -17,6 +17,18 @@ http://doc.sikuli.org/globals.html#importing-other-sikuli-scripts-reuse-code-and
 ***
 ### 導入其他 Sikuli 腳本
 
+* 引入範例 ( 不用加附檔名，範例為同一層)
+
+```
+# supposing there is a myLib.sikuli
+import myLib
+
+# supposing myLib.sikuli contains a function "def myFunction():"
+myLib.myFunction() # makes the call
+```
+
+***
+
 * 先決條件：
 
 包含要匯入的 .sikuli 的目錄/資料夾必須位於sys.path中（請參閱下文：用法）

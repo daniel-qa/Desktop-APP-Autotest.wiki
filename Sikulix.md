@@ -13,3 +13,14 @@
 
 
 ### [常用函式](https://github.com/daniel-qa/Desktop-APP-Autotest/wiki/%E5%B8%B8%E7%94%A8%E5%87%BD%E5%BC%8F)
+
+
+***
+
+### 前置作業
+
+* 加大JVM
+```
+java -Xms1g -Xmx4g -jar sikulix.jar
+```
+這個指令會讓 SikuliX 在啟動時分配 1GB 的初始記憶體，並且最大可使用 2GB 的記憶體。
